@@ -1,0 +1,1 @@
+ /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/flutter_build/2a74331f9d2250e3e079a5011fb6be4a/native_assets.json:  /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/objective_c.dylib

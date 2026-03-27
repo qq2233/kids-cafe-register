@@ -1,0 +1,65 @@
+Running `(cd /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/; TMPDIR=/var/folders/ry/_dn8yv4d09508tgvq77j5c9r0000gn/T/ PATH=/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin HOME=/Users/jijing /opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart --packages=/Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/package_config.json /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/objective_c/7ad245dadc/hook.dill --config=/Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/objective_c/7ad245dadc/input.json )`.
+INFO: 2026-03-08 10:31:15.504383: Running `/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --version`.
+
+INFO: 2026-03-08 10:31:15.517513: Running `/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --version`.
+
+INFO: 2026-03-08 10:31:15.531734: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/include/dart_api_dl.c -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-03-08 10:31:15.532129: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c.c -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o
+
+INFO: 2026-03-08 10:31:15.532361: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/test/util.c -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/test/util.c.o
+
+INFO: 2026-03-08 10:31:15.532483: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/input_stream_adapter.m -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-03-08 10:31:15.532694: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c.m -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o
+
+INFO: 2026-03-08 10:31:15.532826: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/observer.m -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o
+
+INFO: 2026-03-08 10:31:15.533074: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/protocol.m -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o
+
+
+
+INFO: 2026-03-08 10:31:15.533210: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/jijing/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c_bindings_generated.m -fpic -I src -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-03-08 10:31:15.577554: 
+INFO: 2026-03-08 10:31:15.577656: 
+INFO: 2026-03-08 10:31:15.577686: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-03-08 10:31:15.582380: 
+INFO: 2026-03-08 10:31:15.582434: 
+INFO: 2026-03-08 10:31:15.582445: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o
+
+INFO: 2026-03-08 10:31:15.595028: 
+INFO: 2026-03-08 10:31:15.595113: 
+INFO: 2026-03-08 10:31:15.595143: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o
+
+INFO: 2026-03-08 10:31:15.599291: 
+INFO: 2026-03-08 10:31:15.599374: 
+INFO: 2026-03-08 10:31:15.599404: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/test/util.c.o
+
+INFO: 2026-03-08 10:31:15.600298: 
+INFO: 2026-03-08 10:31:15.600334: 
+INFO: 2026-03-08 10:31:15.600346: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o
+
+INFO: 2026-03-08 10:31:15.795920: 
+INFO: 2026-03-08 10:31:15.795975: 
+INFO: 2026-03-08 10:31:15.795988: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o
+
+INFO: 2026-03-08 10:31:15.801124: 
+INFO: 2026-03-08 10:31:15.801163: 
+INFO: 2026-03-08 10:31:15.801177: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o
+
+INFO: 2026-03-08 10:31:15.802577: 
+INFO: 2026-03-08 10:31:15.802597: 
+INFO: 2026-03-08 10:31:15.802607: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-03-08 10:31:15.819891: 
+INFO: 2026-03-08 10:31:15.819921: 
+INFO: 2026-03-08 10:31:15.819931: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-03-08 10:31:15.820239: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -shared -Wl,-encryptable -undefined dynamic_lookup -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-darwin -mmacos-version-min=13 /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/test/util.c.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o -o /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/objective_c.dylib
+
+INFO: 2026-03-08 10:31:15.858163: 
+INFO: 2026-03-08 10:31:15.858244: 
+INFO: 2026-03-08 10:31:15.858256: Generated /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/objective_c.dylib
+

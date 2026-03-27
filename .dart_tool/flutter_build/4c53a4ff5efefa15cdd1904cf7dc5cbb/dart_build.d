@@ -1,0 +1,1 @@
+ /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/flutter_build/4c53a4ff5efefa15cdd1904cf7dc5cbb/dart_build_result.json:  /Users/jijing/Documents/cc/kids_cafe_register/.dart_tool/package_config.json /Users/jijing/Documents/cc/kids_cafe_register/pubspec.yaml /opt/homebrew/share/flutter/bin/cache/dart-sdk/version
